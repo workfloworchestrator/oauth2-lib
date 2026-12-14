@@ -1000,7 +1000,7 @@ wheels = [
 
 [[package]]
 name = "oauth2-lib"
-version = "3.2.0"
+version = "3.2.1"
 source = { editable = "." }
 dependencies = [
     { name = "asyncstdlib" },
